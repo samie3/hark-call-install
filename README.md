@@ -18,20 +18,20 @@ Wait for "Hark Call vX.Y.Z is installed". Your data folder (customers, calls, re
 Or download and run / أو حمّل وشغّل:
 
 ```powershell
-iwr https://github.com/samie3/hark-call-install/releases/latest/download/install.ps1 -OutFile "$env:TEMP\hark-call-install.ps1"; powershell -NoProfile -ExecutionPolicy Bypass -File "$env:TEMP\hark-call-install.ps1"
+iwr https://raw.githubusercontent.com/samie3/hark-call-install/main/install.ps1 -OutFile "$env:TEMP\hark-call-install.ps1"; powershell -NoProfile -ExecutionPolicy Bypass -File "$env:TEMP\hark-call-install.ps1"
 ```
 
 ## Files / الملفات
 
 | File | What it is |
 |---|---|
-| `install.ps1` | The latest installer (also attached to the latest release) / آخر مثبّت |
+| `install.ps1` | The latest installer / آخر مثبّت |
 | `install.ps1.sha256` | Its fingerprint: SHA-256 of `install.ps1` as UTF-8 text without the byte-order mark / البصمة |
 | `latest.json` | Latest version, fingerprint and download links / آخر إصدار وروابطه |
 
 Stable links / روابط ثابتة:
-- https://github.com/samie3/hark-call-install/releases/latest/download/install.ps1
-- https://github.com/samie3/hark-call-install/releases/latest/download/install.ps1.sha256
 - https://raw.githubusercontent.com/samie3/hark-call-install/main/install.ps1
+- https://raw.githubusercontent.com/samie3/hark-call-install/main/install.ps1.sha256
+- https://raw.githubusercontent.com/samie3/hark-call-install/main/latest.json
 
 Changes in each version are listed in the release notes. / التغييرات لكل إصدار مكتوبة في ملاحظات الإصدار.
