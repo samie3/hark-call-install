@@ -1,0 +1,9 @@
+{
+ "name": "Hark Call",
+ "version": "0.3.19",
+ "installer_sha256": "152272414202c7d42e883ac3324e2386d160f8330f72c2169c0f02e40c39afcc",
+ "sha256_rule": "SHA-256 of install.ps1 as UTF-8 text without the byte-order mark (same as install.ps1.sha256)",
+ "installer": "https://github.com/samie3/hark-call-install/releases/latest/download/install.ps1",
+ "installer_raw": "https://raw.githubusercontent.com/samie3/hark-call-install/main/install.ps1",
+ "released": "2026-12-28"
+}
